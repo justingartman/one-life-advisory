@@ -23,7 +23,7 @@
       "q": "Do you have a minimum?",
       "a": [
         "There's no minimum to start a conversation or a plan.",
-        "For investment management, our typical starting point is $250,000 in assets available for us to manage. It may be waived, and many younger households begin with planning and add investment management later."
+        "For investment management, our typical starting point is $300,000 in assets available for us to manage. It may be waived, and many younger households begin with planning and add investment management later."
       ]
     },
     {
@@ -70,8 +70,8 @@
     {
       "q": "Where are my investments held?",
       "a": [
-        "Most of our clients' investment accounts are held at Charles Schwab, which serves as the independent custodian.",
-        "The accounts remain in your name, and you continue to receive statements directly from Schwab. We manage the investments in the accounts you've asked us to manage, but we do not take possession of your money."
+        "Most client accounts are held at Altruist, an independent custodian. In some cases, accounts may be held at Charles Schwab instead.",
+        "Either way, the accounts stay in your name, and you receive statements directly from the custodian. We manage the investments in the accounts you've asked us to manage, but we do not take possession of your money."
       ]
     },
     {
